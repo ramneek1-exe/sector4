@@ -3,337 +3,337 @@
     "type": "circuit",
     "slug": "Abu Dhabi",
     "title": "Yas Marina Circuit",
-    "summary": "Yas Marina Circuit is a 5. 281 km track located on Yas Island in Abu Dhabi, designed by Hermann Tilke to host the Formula One season finale. The venue has served as the Abu Dhabi Grand Prix home since 2009, making it the second Middle Eastern Formula One circuit after Bahrain, followed by later additions in Qatar and Saudi Arabia.",
+    "summary": "Yas Marina Circuit, designed by Hermann Tilke, is a 5. 281-kilometer track located on Yas Island in Abu Dhabi that has served as the venue for Formula One's season finale since 2009. The circuit was the second Formula One facility established in the Middle East, following Bahrain's circuit and preceding those built in Qatar and Saudi Arabia.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Yas_Marina_Circuit"
     },
     "track": "Yas Marina Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "635d019150d8d7cd"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "4ec201d074fe8e07"
   },
   "circuit:Australia": {
     "type": "circuit",
     "slug": "Australia",
     "title": "Albert Park Circuit",
-    "summary": "Melbourne's Albert Park Circuit winds around a lake in the Albert Park suburb and hosts the Australian Grand Prix as part of Formula One's calendar. The FIA Grade 1 licensed street course also accommodates the Supercars Championship and various supporting racing categories annually.",
+    "summary": "Albert Park Circuit is a street track encircling Albert Park Lake in Melbourne's Albert Park suburb, hosting the annual Formula One Australian Grand Prix alongside supporting motorsport events. The venue holds FIA Grade 1 certification for racing.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Albert_Park_Circuit"
     },
     "track": "Albert Park Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "d651d2b48433149a"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "a8bb62ad096e0aaa"
   },
   "circuit:Austria": {
     "type": "circuit",
     "slug": "Austria",
     "title": "Red Bull Ring",
-    "summary": "Located in Spielberg, Styria, the 4. 326 km Austrian circuit has hosted the country's Grand Prix across two distinct eras, from 1970 to 1987 under its original Österreichring name and again from 1997 to 2003 following its reconstruction and redesignation as the A1-Ring. The track underwent significant modifications between these periods, including a shortening of its original layout.",
+    "summary": "Located in Spielberg, Austria, this 4. 326 km circuit initially operated as the Österreichring, serving as the venue for the Austrian Grand Prix throughout the 1970s and 1980s. Following a significant redesign and shortening, the track was rebranded and returned to hosting the Austrian Grand Prix in the late 1990s and early 2000s.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Red_Bull_Ring"
     },
     "track": "Red Bull Ring",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "88960b9c64a1c346"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "efee43055c5fbac3"
   },
   "circuit:Azerbaijan": {
     "type": "circuit",
     "slug": "Azerbaijan",
     "title": "Baku City Circuit",
-    "summary": "Baku City Circuit is a street track in Azerbaijan's capital, measuring 6. 003 km per lap and ranking as the fourth-longest venue in Formula One. The circuit first hosted the 2016 European Grand Prix before transitioning to the Azerbaijan Grand Prix from 2017 onwards.",
+    "summary": "The Baku City Circuit is a street circuit in Azerbaijan's capital that spans 6. 003 km, ranking as the fourth-longest venue in Formula One racing. The track hosted its first F1 race as the 2016 European Grand Prix, before being renamed the Azerbaijan Grand Prix from 2017 onwards.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Baku_City_Circuit"
     },
     "track": "Baku City Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "08c50b2ed50ee799"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "762adfa5aff187fe"
   },
   "circuit:Bahrain": {
     "type": "circuit",
     "slug": "Bahrain",
     "title": "Bahrain International Circuit",
-    "summary": "Inaugurated in 2004, the Bahrain International Circuit spans 5. 412 km and hosted the first Formula One grand prix to be held in the Middle East that same year. The 5.",
+    "summary": "Inaugurated in 2004, the Bahrain International Circuit is a 5. 412 km venue that hosted the Middle East's inaugural Formula One Grand Prix. The FIA Grade 1 licensed facility accommodates various motorsport categories including GP2 racing and endurance competitions, while maintaining multiple circuit configurations for different events.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit"
     },
     "track": "Bahrain International Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "40d41c08f5505ea1"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "467094c15dc4bab2"
   },
   "circuit:Barcelona": {
     "type": "circuit",
     "slug": "Barcelona",
     "title": "Circuit de Barcelona-Catalunya",
-    "summary": "Located in Montmeló near Barcelona, Spain, the Circuit de Barcelona-Catalunya spans 4. 657 kilometers and features a balanced mix of extended straights and diverse corner configurations that make it a comprehensive test for racing teams. The venue holds FIA Grade 1 certification and accommodates approximately 140,700 spectators across its grandstands.",
+    "summary": "Located in Montmeló near Barcelona, this 4. 657 km Spanish circuit features a balanced mix of extended straights and diverse corner types, making it a comprehensive test for all racing disciplines. The track holds FIA Grade 1 status and accommodates up to 140,700 spectators across its grandstands.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya"
     },
     "track": "Circuit de Barcelona-Catalunya",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "d78f92ba9f09c9ce"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "e51f99990a3037cb"
   },
   "circuit:Belgium": {
     "type": "circuit",
     "slug": "Belgium",
     "title": "Circuit de Spa-Francorchamps",
-    "summary": "This Belgian circuit, stretching over 7 kilometres through the Ardennes region, has been a mainstay of Formula One racing since 1950 when it featured in the championship's inaugural season. The venue has hosted the Belgian Grand Prix annually from 1985 onwards, with only two exceptions in 2003 and 2006, establishing itself as one of the sport's most enduring and significant racing locations.",
+    "summary": "Located in the Belgian Ardennes near Spa, this 7. 004 km circuit has hosted the Belgian Grand Prix since 1950, making it one of Formula One's oldest venues. The track has maintained continuous Grand Prix status from 1985 onwards, with only two exceptions in 2003 and 2006.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_de_Spa-Francorchamps"
     },
     "track": "Circuit de Spa-Francorchamps",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "6d62ecd22b53dccd"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "107a729e9a9f09eb"
   },
   "circuit:Canada": {
     "type": "circuit",
     "slug": "Canada",
     "title": "Circuit Gilles Villeneuve",
-    "summary": "Located on Montreal's Notre Dame Island, this 4. 361-kilometer Canadian circuit serves as the home of the Formula One Canadian Grand Prix. Beyond hosting Formula One, the venue has accommodated various motorsport series including international sports car racing, open-wheel competition, and stock car racing events.",
+    "summary": "Located on Montreal's Notre Dame Island, this 4. 361-kilometre circuit is Canada's premier Formula One venue, hosting the annual Canadian Grand Prix. Beyond F1, the track has accommodated various international motorsport series including sports car championships and North American racing categories.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_Gilles_Villeneuve"
     },
     "track": "Circuit Gilles Villeneuve",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "cbc4f40032711e1d"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "088e452c46309608"
   },
   "circuit:China": {
     "type": "circuit",
     "slug": "China",
     "title": "Shanghai International Circuit",
-    "summary": "The Shanghai International Circuit in Jiading has been the primary venue for China's Formula One race, the Chinese Grand Prix, which ran annually from 2004 to 2019 before resuming in 2024. Located in Shanghai, the track has expanded its motorsport calendar to include electric racing events alongside its premier Formula One fixture.",
+    "summary": "The Shanghai International Circuit in Jiading has hosted the Chinese Grand Prix intermittently since 2004, with races held through 2019 and resuming from 2024 onward. The venue also began hosting Formula E races starting in 2024 alongside its primary Formula One event.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Shanghai_International_Circuit"
     },
     "track": "Shanghai International Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "2d3cde0248083ab0"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "9fb6ddf354997392"
   },
   "circuit:Great Britain": {
     "type": "circuit",
     "slug": "Great Britain",
     "title": "Silverstone Circuit",
-    "summary": "Located near Silverstone in Northamptonshire, England, this racing facility has been synonymous with the British Grand Prix since 1948 and notably staged the inaugural World Championship race in 1950. After sharing hosting duties with Aintree and Brands Hatch for three decades, the circuit became the permanent home of Britain's Formula One event from 1987 onward.",
+    "summary": "Silverstone is an English racing venue situated near Northamptonshire that has served as the permanent home of the British Grand Prix since 1987, having first hosted the event in 1948. The circuit gained historic significance by staging the inaugural World Championship race in 1950, before the British Grand Prix alternated between three different tracks during the 1955-1986 period. Beyond Formula One, the facility also regularly features the British MotoGP round.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Silverstone_Circuit"
     },
     "track": "Silverstone Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "2d427c342705004a"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "237f9a34896357c3"
   },
   "circuit:Hungary": {
     "type": "circuit",
     "slug": "Hungary",
     "title": "Hungaroring",
-    "summary": "The Hungaroring is a 4. 381 km permanent circuit near Budapest, Hungary, hosting the Hungarian Grand Prix and notably the first Formula One race held in Eastern Europe when it opened in 1986. Built in just eight months near a major highway after government officials rejected plans for a street circuit in Budapest's central park, the inaugural race commemorated János Drapál, a pioneering Hungarian motorcycle racer.",
+    "summary": "The Hungaroring, a 4. 381 km permanent facility located near Budapest in Mogyoród, hosted the inaugural Formula One Grand Prix held in Eastern Europe when it opened in 1986. Built in just eight months near a major highway after initial plans for a Monaco-style street circuit in Budapest's central park were rejected, the track was constructed remarkably quickly compared to other Formula One venues.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Hungaroring"
     },
     "track": "Hungaroring",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "1b13e775d4b47982"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "317107de1eff5ade"
   },
   "circuit:Italy": {
     "type": "circuit",
     "slug": "Italy",
     "title": "Autodromo Nazionale Monza",
-    "summary": "Located near Milan in northern Italy, Monza is a 5. 793 km circuit constructed in 1922 as mainland Europe's oldest purpose-built racing venue. The track, nicknamed \"the Temple of Speed\" for its extended straights and fast cornering sections, has hosted the Italian Grand Prix since 1949 and remains one of only four circuits to appear continuously on the Formula One calendar from the championship's start.",
+    "summary": "Located near Milan in northern Italy, Monza is a 5. 793 km circuit constructed in 1922 and recognized as Europe's oldest purpose-built racing venue. The track has hosted the Italian Grand Prix annually since 1949, with only a single interruption in 1980, making it one of four circuits to maintain continuous presence on the Formula One calendar from the sport's beginning, while earning its nickname \"the Temple of Speed\" from its characteristic high-velocity layout.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Monza_Circuit"
     },
     "track": "Autodromo Nazionale Monza",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "db6d605fd92424f9"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "dc7dc28d1fe4247f"
   },
   "circuit:Japan": {
     "type": "circuit",
     "slug": "Japan",
     "title": "Suzuka International Racing Course",
-    "summary": "The Suzuka Circuit, stretching 5. 807 kilometers through Mie Prefecture in Japan, stands as one of motorsport's premier venues under Honda Mobilityland's management. The track gained prominence hosting Formula One races alongside Japan's top domestic racing series, drawing capacity crowds of up to 155,000 spectators.",
+    "summary": "Located in Mie Prefecture, Japan, the Suzuka Circuit is a 5. 807 km figure-eight track operated by Honda Mobilityland that hosts major international racing events. The venue, which accommodates 155,000 spectators, serves as a prominent venue for both Formula One and Japanese Super Formula championships.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Suzuka_Circuit"
     },
     "track": "Suzuka International Racing Course",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "2d9e77ce93f23c39"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "5afb4b763d603779"
   },
   "circuit:Las Vegas": {
     "type": "circuit",
     "slug": "Las Vegas",
     "title": "Las Vegas Strip Circuit",
-    "summary": "The Las Vegas Strip Circuit is a street-based racing venue situated in Paradise, Nevada, that navigates through the famous Las Vegas Boulevard and its surrounding urban landscape. The track passes by iconic casino resorts and entertainment venues such as Caesars Palace, Bellagio, and Paris Las Vegas, as well as the MSG Sphere, making it one of the most distinctive racing environments in motorsport.",
+    "summary": "The Las Vegas Strip Circuit is a street course located in Paradise, Nevada, that navigates through sections of the famous Las Vegas Boulevard and its surrounding urban landscape. The layout features several of the city's most iconic destinations, including major resort properties and entertainment venues like the MSG Sphere, Caesars Palace, Bellagio, and Paris Las Vegas as it winds through the downtown area.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip_Circuit"
     },
     "track": "Las Vegas Strip Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "fa2b7b2b3f13c290"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "8dc1a6ac04b5000a"
   },
   "circuit:Mexico City": {
     "type": "circuit",
     "slug": "Mexico City",
     "title": "Autódromo Hermanos Rodríguez",
-    "summary": "Located in Mexico City, the Autódromo Hermanos Rodríguez is a 4. 304 km circuit named after brothers Ricardo and Pedro Rodríguez, both prominent racing drivers who died in motorsport accidents during the 1960s. The track resumed hosting Formula One's Mexican Grand Prix from 2015 onwards on its current configuration, having previously staged the race during two earlier eras, most recently in 1992.",
+    "summary": "Located in Mexico City, the Autódromo Hermanos Rodríguez is a 4. 304 km circuit honoring brothers Ricardo and Pedro Rodríguez, both accomplished racing drivers who died in separate accidents. The venue returned to Formula One's calendar in 2015 after a 23-year absence, hosting the Mexican Grand Prix on its reconfigured layout, an event now branded as the Mexico City Grand Prix since 2021.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Aut%C3%B3dromo_Hermanos_Rodr%C3%ADguez"
     },
     "track": "Autódromo Hermanos Rodríguez",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "bc48165e0d3c598f"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "90d36dbf070cbaac"
   },
   "circuit:Miami": {
     "type": "circuit",
     "slug": "Miami",
     "title": "Miami International Autodrome",
-    "summary": "The Miami International Autodrome is a temporary circuit constructed around Hard Rock Stadium in Miami Gardens, featuring a 3. 363-mile layout with 19 corners and qualifying speeds averaging 139 mph. Designed by Apex Circuit Design, it was purpose-built for the Miami Grand Prix, which joined the Formula One calendar in 2022, though it has since accommodated other racing series including Formula E from 2025–26.",
+    "summary": "The Miami International Autodrome is a temporary circuit constructed around Hard Rock Stadium in Miami Gardens, featuring a 3. 363-mile layout with 19 corners designed specifically for Formula One racing. Built by established F1 track designers, the circuit has hosted the Miami Grand Prix since joining the championship calendar in 2022, with average qualifying speeds reaching 139 mph.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Miami_International_Autodrome"
     },
     "track": "Miami International Autodrome",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "e746397e6791ba53"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "a065f4f385d3a517"
   },
   "circuit:Monaco": {
     "type": "circuit",
     "slug": "Monaco",
     "title": "Circuit de Monaco",
-    "summary": "The Monaco Grand Prix takes place on a 3. 337 km street circuit that winds through the streets of Monte Carlo and La Condamine, encircling the harbor area. Though officially known as the Circuit de Monaco, it is popularly called the Monte Carlo circuit due to its location predominantly within the Monte Carlo district of the principality.",
+    "summary": "The Circuit de Monaco is a 3. 337 km street track that winds through the Monte Carlo and La Condamine districts of Monaco, encircling the harbour area. Though officially named after the principality itself, it is widely known as the Monte Carlo circuit due to its primary location within that neighbourhood.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_de_Monaco"
     },
     "track": "Circuit de Monaco",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "c21bb1b89a48ece6"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "9bb35fbf98c55840"
   },
   "circuit:Netherlands": {
     "type": "circuit",
     "slug": "Netherlands",
     "title": "Circuit Zandvoort",
-    "summary": "Located in the Dutch coastal dunes near Amsterdam, Circuit Zandvoort is a 4. 259 km track known for its dramatic elevation changes and steeply banked corners that wind through the sand dunes alongside the North Sea. The venue hosted the revived Dutch Grand Prix from 2021 to 2026, earning its nickname \"The Roller Coaster in the Dunes\" from fans due to the unique combination of rapid height variations and extreme banking on turns like Tarzan and Hugenholtz.",
+    "summary": "Located in the Dutch coastal dunes near Amsterdam, Circuit Zandvoort is a 4. 259 km track famous for its dramatic elevation changes and steeply banked corners that create a thrilling driving experience. The venue hosted the Dutch Grand Prix from 2021 until 2026, returning Formula One to the Netherlands after a lengthy absence.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_Zandvoort"
     },
     "track": "Circuit Zandvoort",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "b39bf3447acb1813"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "6c89e349bf6dd073"
   },
   "circuit:Qatar": {
     "type": "circuit",
     "slug": "Qatar",
     "title": "Lusail International Circuit",
-    "summary": "Located north of Doha in Qatar, the Lusail International Circuit is a 5. 419 km track featuring a 1. 068 km main straight and holding FIA Grade 1 certification.",
+    "summary": "The Lusail International Circuit sits north of Doha in Qatar and stretches 5. 419 kilometers with a primary straight spanning 1. 068 kilometers.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Lusail_International_Circuit"
     },
     "track": "Lusail International Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "6385d57f35df27f9"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "77c412b9e9487997"
   },
   "circuit:São Paulo": {
     "type": "circuit",
     "slug": "São Paulo",
     "title": "Autódromo José Carlos Pace",
-    "summary": "Interlagos is a 4. 309 km Brazilian racing venue in São Paulo that opened in 1940 and was later renamed after Formula One driver José Carlos Pace, who tragically died in an aviation accident in 1977. The counterclockwise circuit features supporting facilities including a karting track dedicated to Ayrton Senna.",
+    "summary": "Located in São Paulo, Interlagos is a 4. 309 km counterclockwise circuit that opened in 1940 and was later renamed in tribute to late Formula One driver José Carlos Pace. The venue hosts major motorsport events and features additional facilities including a kart track dedicated to another Brazilian racing legend, Ayrton Senna.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Interlagos_Circuit"
     },
     "track": "Autódromo José Carlos Pace",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "f7cc46fe03d8c82e"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "40d9d1713e631970"
   },
   "circuit:Saudi Arabia": {
     "type": "circuit",
     "slug": "Saudi Arabia",
     "title": "Jeddah Corniche Circuit",
-    "summary": "The Jeddah Corniche Circuit is a street track situated along Saudi Arabia's Red Sea waterfront in Jeddah. Since 2021, it has served as the venue for Formula One's Saudi Arabian Grand Prix, and recently began hosting an international electric racing series event as well.",
+    "summary": "The Jeddah Corniche Circuit is a street track positioned along Saudi Arabia's Red Sea coastline that has served as the venue for the Formula One Saudi Arabian Grand Prix since its debut in 2021, while also hosting the Formula E championship from 2025 onward.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jeddah_Corniche_Circuit"
     },
     "track": "Jeddah Corniche Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "6d4313a16d322482"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "023bc5bd240a0c4f"
   },
   "circuit:Singapore": {
     "type": "circuit",
     "slug": "Singapore",
     "title": "Marina Bay Street Circuit",
-    "summary": "The Marina Bay Street Circuit winds through central Singapore, traversing the Downtown Core and Kallang districts as it loops around Marina Bay.",
+    "summary": "The Marina Bay Street Circuit winds through Singapore's downtown waterfront precinct, incorporating the urban areas of Downtown Core and Kallang into its racing layout.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Marina_Bay_Street_Circuit"
     },
     "track": "Marina Bay Street Circuit",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "157226da8aee62be"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "968404abc390ca72"
   },
   "circuit:Spain": {
     "type": "circuit",
     "slug": "Spain",
     "title": "Circuit de Barcelona-Catalunya",
-    "summary": "Located in Montmeló near Barcelona, the Circuit de Barcelona-Catalunya stretches 4. 657 kilometers and features a balanced mix of extended straights and diverse corner configurations, making it a versatile test of driver and machine capabilities. The venue holds an FIA Grade 1 license and accommodates approximately 140,700 spectators across its grandstands.",
+    "summary": "Located in Montmeló near Barcelona, Spain, the Circuit de Barcelona-Catalunya spans 4. 657 kilometers and features a balanced mix of straights and corners that test various racing skills. The venue holds an FIA Grade 1 license and accommodates over 140,000 spectators across its grandstands.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_de_Barcelona-Catalunya"
     },
     "track": "Circuit de Barcelona-Catalunya",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "ff2069ae9b3d13cf"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "0f971ff7141b158c"
   },
   "circuit:United States": {
     "type": "circuit",
     "slug": "United States",
     "title": "Circuit of the Americas",
-    "summary": "The Circuit of the Americas in Austin, Texas is a 3. 426-mile Grade 1 FIA facility that hosts the Formula One United States Grand Prix alongside major motorsport events including MotoGP and endurance racing championships. The track has previously accommodated various racing series ranging from IndyCar to rallycross competitions across its extensive motorsport calendar.",
+    "summary": "Located in Austin, Texas, the Circuit of the Americas is a Grade 1 FIA-approved 3. 426-mile track that serves as the venue for the Formula One United States Grand Prix alongside major motorsport events including MotoGP and endurance racing championships. The facility has hosted various racing series over the years, ranging from IndyCar competitions to international sports car events.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Circuit_of_the_Americas"
     },
     "track": "Circuit of the Americas",
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "61d9bd55d03748cd"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "4ecfab304dcf0b2b"
   },
   "driver:ALB": {
     "type": "driver",
@@ -345,488 +345,488 @@
       "url": "https://en.wikipedia.org/wiki/Alex_Albon"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
+    "generatedAt": "2026-11-22T23:06:41.127Z",
     "contentHash": "3ef9d7a26729ec91"
   },
   "driver:ALO": {
     "type": "driver",
     "slug": "ALO",
     "title": "Fernando Alonso",
-    "summary": "Spanish driver Fernando Alonso currently races for Aston Martin in Formula One, where he has claimed 32 Grand Prix victories across a 23-season career. He secured back-to-back world championships with Renault in 2005 and 2006, and stands as the sole driver to have won both the Formula One drivers' title and the World Endurance Championship, the latter achieved in 2018-19 alongside multiple Le Mans victories.",
+    "summary": "The Spanish driver currently races for Aston Martin in Formula One, having claimed back-to-back world championships with Renault in 2005 and 2006 and accumulated 32 race victories across his 23-year career. Beyond single-seaters, Alonso has achieved remarkable success in endurance racing, winning the 2018-19 FIA World Endurance Championship and securing two Le Mans 24 Hours victories with Toyota, making him the sole driver to have conquered both the Formula One and World Endurance championships.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Fernando_Alonso"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "e9a2d59bf542a977"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "c6f95a6e5e16e7f6"
   },
   "driver:ANT": {
     "type": "driver",
     "slug": "ANT",
     "title": "Andrea Kimi Antonelli",
-    "summary": "Andrea Kimi Antonelli represents Italy in Formula One, driving for Mercedes. The Italian driver achieved championship success in 2026, setting the record as the sport's youngest world champion, and has secured nine race victories since joining the grid in 2025.",
+    "summary": "Italian driver Andrea Kimi Antonelli represents Mercedes in Formula One, having claimed the 2026 World Drivers' Championship as the sport's youngest-ever titleholder. Since making his debut in 2025, he has secured nine Grand Prix victories.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Kimi_Antonelli"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "f268f768e725a3ad"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "c0e6260247dfb4f0"
   },
   "driver:BEA": {
     "type": "driver",
     "slug": "BEA",
     "title": "Oliver Bearman",
-    "summary": "Oliver Bearman is a British Formula One driver currently racing for Haas.",
+    "summary": "Oliver Bearman is a British Formula One driver currently racing for Haas, competing at the highest level of motorsport.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Oliver_Bearman"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "dcb32bdc4de1d583"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "caf469c867bebe9d"
   },
   "driver:BOR": {
     "type": "driver",
     "slug": "BOR",
     "title": "Gabriel Bortoleto",
-    "summary": "Brazilian driver Gabriel Bortoleto currently races in Formula One with the Audi team, bringing his motorsport expertise to the grid.",
+    "summary": "Brazilian racing driver Gabi Bortoleto competes in the Formula One World Championship, currently representing the Audi team in the sport's top category.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "a4def74157d65a7f"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "9399e08a59caa1b6"
   },
   "driver:BOT": {
     "type": "driver",
     "slug": "BOT",
     "title": "Valtteri Bottas",
-    "summary": "Finnish driver Valtteri Bottas currently races for Cadillac in Formula One, bringing over a decade of experience to the grid. The two-time championship runner-up has secured ten Grand Prix victories during his career, with his closest title challenges coming in 2019 and 2020 whilst driving for Mercedes.",
+    "summary": "Finnish driver Valtteri Bottas currently races for Cadillac in Formula One after a lengthy career spanning 13 seasons. He achieved two consecutive runner-up finishes in the drivers' championship during his time with Mercedes in 2019 and 2020, accumulating 10 Grand Prix victories throughout his Formula One tenure.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Valtteri_Bottas"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "5a20bf1c600e0a97"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "fbc4d30f0d8beeaf"
   },
   "driver:COL": {
     "type": "driver",
     "slug": "COL",
     "title": "Franco Colapinto",
-    "summary": "Franco Alejandro Colapinto is an Argentine motorsport competitor currently racing in Formula One with Alpine.",
+    "summary": "Argentine driver Franco Alejandro Colapinto currently races for Alpine in Formula One competition.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Franco_Colapinto"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "a81c479e3d35a959"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "80f3fd93458f9bfd"
   },
   "driver:DOO": {
     "type": "driver",
     "slug": "DOO",
     "title": "Jack Doohan (racing driver)",
-    "summary": "Australian driver Jack Doohan competes in LMP2 racing for AF Corse in the Asian Le Mans Series, having previously driven for Nielsen Racing in the European series. He holds a reserve driver position with Haas in Formula One, where he made appearances at seven Grands Prix during the 2024-2025 season.",
+    "summary": "Jack Doohan, an Australian racing driver, holds a reserve driver position with the Haas Formula One team while competing in the LMP2 category of the Asian Le Mans Series for AF Corse. Between 2024 and 2025, he participated in seven Formula One Grand Prix events.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Jack_Doohan"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "845227a6aaf30fc3"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "7030b6ffb5845714"
   },
   "driver:GAS": {
     "type": "driver",
     "slug": "GAS",
     "title": "Pierre Gasly",
-    "summary": "Pierre Gasly is a French Formula One driver currently racing for Alpine. The driver achieved a Grand Prix victory at Monza in 2020 while competing for AlphaTauri.",
+    "summary": "Pierre Gasly is a French Formula One driver currently racing for Alpine. The driver achieved his sole grand prix victory at Monza in 2020 while competing for AlphaTauri.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Pierre_Gasly"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "5aaedd9daae64f0b"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "1bfc143e626b5e2b"
   },
   "driver:HAD": {
     "type": "driver",
     "slug": "HAD",
     "title": "Isack Hadjar",
-    "summary": "Isack Alexandre Hadjar is a Franco-Algerian driver who represents France in Formula One while racing for Red Bull Racing.",
+    "summary": "Isack Alexandre Hadjar is a racing driver holding both French and Algerian nationality who represents France in Formula One while driving for Red Bull Racing.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Isack_Hadjar"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "3a0076da9a624479"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "7b1dfb463b17eb64"
   },
   "driver:HAM": {
     "type": "driver",
     "slug": "HAM",
     "title": "Lewis Hamilton",
-    "summary": "Lewis Hamilton is a British Formula One driver currently racing for Ferrari who has achieved seven World Drivers' Championship titles, matching Michael Schumacher's record. He holds multiple circuit records including the most race victories, pole positions, and podium finishes in the sport's history.",
+    "summary": "Lewis Hamilton is a British Formula One driver currently racing for Ferrari who has achieved seven world championship titles, matching Michael Schumacher's record. He holds numerous performance records including the most race victories, pole positions, and podium finishes in the sport's history.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "96bdd43173a2d4aa"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "d0b0cee6cb65d44c"
   },
   "driver:HUL": {
     "type": "driver",
     "slug": "HUL",
     "title": "Nico Hülkenberg",
-    "summary": "German driver Nicolas Hülkenberg currently competes in Formula One for Audi, bringing extensive experience across multiple racing disciplines. Beyond his single-seater career, he achieved significant success in endurance racing, notably securing victory at the 24 Hours of Le Mans in 2015 driving for Porsche.",
+    "summary": "Nicolas Hülkenberg is a German Formula One driver currently racing for Audi, bringing extensive experience from his lengthy career in the sport. Beyond his Formula One commitments, he has achieved notable success in endurance racing, including a victory at the 24 Hours of Le Mans in 2015 driving for Porsche.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "204f25ce78dbc601"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "b634967c50e37eed"
   },
   "driver:LAW": {
     "type": "driver",
     "slug": "LAW",
     "title": "Liam Lawson",
-    "summary": "Liam Lawson is a New Zealand-born racing driver currently competing in Formula One with the Racing Bulls team.",
+    "summary": "Liam Lawson, a New Zealand motorsport competitor, currently drives for Racing Bulls in the Formula One championship.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Liam_Lawson"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "9dc43caed6a1433e"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "ef7aed0035d1cc75"
   },
   "driver:LEC": {
     "type": "driver",
     "slug": "LEC",
     "title": "Charles Leclerc",
-    "summary": "The Monégasque driver currently races for Ferrari in Formula One, having secured nine race victories throughout his career. Leclerc finished second in the 2022 drivers' championship, representing his best result to date in the sport.",
+    "summary": "Charles Leclerc, a Monégasque driver, races for Ferrari in Formula One and has secured nine Grand Prix victories during his tenure in the sport. He finished as championship runner-up in 2022 while competing for the Maranello team.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Charles_Leclerc"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "20169031de2d8bd2"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "e863e81af5b1b9ba"
   },
   "driver:MAG": {
     "type": "driver",
     "slug": "MAG",
     "title": "Kevin Magnussen",
-    "summary": "K-Mag is a Danish racing driver who most recently competed in Formula One during 2022-2024 before transitioning to endurance racing. He currently competes in the World Endurance Championship as a factory driver for BMW with WRT. His earlier F1 career spanned 2014-2020 with a gap before his return to the grid.",
+    "summary": "Kevin Magnussen is a Danish driver who has participated in Formula One across two separate periods, from 2014-2020 and again from 2022-2024. Currently, he competes in the FIA World Endurance Championship, driving for WRT in a factory capacity with BMW.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Kevin_Magnussen"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "82e1763c54755b6a"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "06effb1b537e0654"
   },
   "driver:NOR": {
     "type": "driver",
     "slug": "NOR",
     "title": "Lando Norris",
-    "summary": "Lando Norris, a British driver, claimed the 2025 Formula One world title while racing for McLaren, adding to his tally of 14 Grand Prix victories accumulated over eight seasons in the sport.",
+    "summary": "Lando Norris, a British driver currently racing for McLaren, claimed the 2025 Formula One World Drivers' Championship with the team. Throughout his eight-season career, he has accumulated 14 Grand Prix victories.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Lando_Norris"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "06fa1a513b550851"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "d0ec695526d77649"
   },
   "driver:OCO": {
     "type": "driver",
     "slug": "OCO",
     "title": "Esteban Ocon",
-    "summary": "Esteban Ocon, a French racing driver, most recently drove for Haas in Formula One after previously securing a victory at the 2021 Hungarian Grand Prix while competing for Alpine.",
+    "summary": "Esteban Ocon is a French racing driver whose most recent Formula One assignment was with Haas. The highlight of his career came in 2021 when he secured victory at the Hungarian Grand Prix while driving for Alpine.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Esteban_Ocon"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "e01d8aee0a738350"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "40260ff95044c3c3"
   },
   "driver:PER": {
     "type": "driver",
     "slug": "PER",
     "title": "Sergio Pérez",
-    "summary": "Sergio Pérez is a Mexican driver currently competing in Formula One for Cadillac, bringing over a decade and a half of experience to the grid. The veteran has achieved six Grand Prix victories during his lengthy career and finished as championship runner-up in 2023 while driving for Red Bull.",
+    "summary": "Sergio \"Checo\" Pérez, a Mexican driver, currently races for Cadillac in Formula One after a lengthy career spanning 15 seasons. He achieved six Grand Prix victories and finished as championship runner-up in 2023 during his time with Red Bull.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "d97d00a849128f2c"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "3b995cfcfa9ee4d9"
   },
   "driver:PIA": {
     "type": "driver",
     "slug": "PIA",
     "title": "Oscar Piastri",
-    "summary": "Oscar Piastri is an Australian driver currently racing for McLaren in Formula One, with nine race victories to his name across four seasons of competition.",
+    "summary": "Oscar Piastri, an Australian racing driver, currently races for McLaren in Formula One. Throughout his four seasons in the sport, he has secured nine Grand Prix victories.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Oscar_Piastri"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "43de8475b770351f"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "d68908491f5e33d1"
   },
   "driver:RIC": {
     "type": "driver",
     "slug": "RIC",
     "title": "Daniel Ricciardo",
-    "summary": "Daniel Ricciardo, an Australian driver known by the nickname \"the Honey Badger,\" competed in Formula One for 14 seasons between 2011 and 2024, securing eight Grand Prix victories during his career in the sport.",
+    "summary": "Daniel Ricciardo, an Australian driver known as \"the Honey Badger,\" competed in Formula One for 14 seasons between 2011 and 2024, securing eight Grand Prix victories during his career in the sport.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Daniel_Ricciardo"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "daddc45910cd0ed1"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "57f84f5a28ce0d1a"
   },
   "driver:RUS": {
     "type": "driver",
     "slug": "RUS",
     "title": "George Russell (racing driver)",
-    "summary": "British driver George Russell currently races for Mercedes in Formula One, having secured eight race victories throughout his eight seasons in the sport.",
+    "summary": "British driver George Russell currently races for Mercedes in Formula One, having secured eight Grand Prix victories throughout his eight seasons competing at the sport's highest level.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "f8f4c466b318c4ec"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "38313f701d488a12"
   },
   "driver:SAI": {
     "type": "driver",
     "slug": "SAI",
     "title": "Carlos Sainz Jr.",
-    "summary": "Spanish driver Carlos Sainz Jr. currently races for Williams in Formula One, where he has accumulated four race victories throughout his 12-year career in the sport.",
+    "summary": "Spanish driver Carlos Sainz Jr. currently races for Williams in Formula One, where he has accumulated four career victories throughout his twelve seasons competing at the sport's highest level.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr."
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "fcdefbb0c5f1e4df"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "bb2fdf8822f9cec4"
   },
   "driver:SAR": {
     "type": "driver",
     "slug": "SAR",
     "title": "Logan Sargeant",
-    "summary": "Logan Sargeant is an American driver who raced in Formula One during 2023 and 2024 before transitioning to endurance racing. He currently competes in the FIA World Endurance Championship, where he will drive for Ford after previously racing in the LMGT3 category with Proton Competition.",
+    "summary": "American driver Logan Sargeant competed in Formula One during the 2023 and 2024 seasons before transitioning to endurance racing. He currently races for Ford in the FIA World Endurance Championship, having previously participated in the LMGT3 category with Proton Competition in the same series.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Logan_Sargeant"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "f5d69df9747fa164"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "375ea1783681e071"
   },
   "driver:STR": {
     "type": "driver",
     "slug": "STR",
     "title": "Lance Stroll",
-    "summary": "Lance Stroll is a Canadian Formula One driver currently racing for Aston Martin, competing under his more commonly used name rather than his full surname Strulovitch.",
+    "summary": "Lance Stroll is a Canadian Formula One driver currently competing for Aston Martin in the sport's premier championship.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Lance_Stroll"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "9b8ff699147f1ea0"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "d175804968b01e34"
   },
   "driver:TSU": {
     "type": "driver",
     "slug": "TSU",
     "title": "Yuki Tsunoda",
-    "summary": "Yuki Tsunoda, a Japanese driver, transitioned to a reserve role with Red Bull Racing and Racing Bulls after competing as a full-time Formula One competitor from 2021 through 2025.",
+    "summary": "Yuki Tsunoda is a Japanese driver currently functioning as a reserve for both Red Bull Racing and Racing Bulls in Formula One. He competed as a full-time driver from 2021 through 2025 before transitioning to a reserve role for the 2026 season.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Yuki_Tsunoda"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "591a9c426bca866f"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "3e7bb437975e9426"
   },
   "driver:VER": {
     "type": "driver",
     "slug": "VER",
     "title": "Max Verstappen",
-    "summary": "Dutch and Belgian driver Max Verstappen competes for Red Bull Racing in Formula One, having secured four consecutive world championship titles between 2021 and 2024. Over his 12-season career, he has accumulated 75 Grand Prix victories.",
+    "summary": "The Dutch-Belgian driver Max Verstappen represents the Netherlands in Formula One while racing for Red Bull Racing, where he has claimed four consecutive World Drivers' Championship titles between 2021 and 2024. Over his 12 seasons in the sport, Verstappen has accumulated 75 Grand Prix victories, establishing himself as one of the grid's most successful competitors.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Max_Verstappen"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "6ac25e83ada8b2b6"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "0bb401999a80210a"
   },
   "driver:ZHO": {
     "type": "driver",
     "slug": "ZHO",
     "title": "Zhou Guanyu",
-    "summary": "Zhou Guanyu holds the distinction of being the sole Chinese driver to have competed in Formula One, with active participation spanning from 2022 through 2024. Currently, he operates in a reserve capacity for the Cadillac Formula One team.",
+    "summary": "Zhou Guanyu, China's sole Formula One competitor to date, raced in the championship between 2022 and 2024 before transitioning to a reserve role with Cadillac. He continues his involvement with the team in a supporting capacity.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Zhou_Guanyu"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "2a5a36bb6b5782a4"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "068479eadf94aef2"
   },
   "team:Alpine": {
     "type": "team",
     "slug": "Alpine",
     "title": "Alpine F1 Team",
-    "summary": "Operating from Enstone since 2021 under the Alpine marque, this squad succeeded the long-running Renault F1 Team as the French manufacturer's official works outfit. The rebranding shifted focus toward Renault's high-performance Alpine brand, with the team maintaining that designation until the parent company's withdrawal from the sport after the 2025 season.",
+    "summary": "Based in Enstone, this French-backed team has competed under the Alpine banner since 2021, serving as Renault's official Formula One operation through a rebranding designed to highlight the Alpine sports car marque. The team maintained its works status with Groupe Renault until the manufacturer's departure from the sport at the conclusion of 2025.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Alpine_F1_Team"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "094891c0288af222"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "22ca581aac1dc584"
   },
   "team:Aston Martin": {
     "type": "team",
     "slug": "Aston Martin",
     "title": "Aston Martin in Formula One",
-    "summary": "Aston Martin, a British manufacturer, has competed in Formula One across multiple eras under different organizational structures, with the current iteration operating as AMR GP Limited and racing under the Aston Martin Aramco Formula One Team designation.",
+    "summary": "Aston Martin, a British manufacturer, has competed in Formula One under different guises throughout its history, with the current iteration operating as AMR GP Limited and racing under the Aston Martin Aramco Formula One Team name.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Aston_Martin_in_Formula_One"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "0ad472a338f7a927"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "1bb3b76a21159779"
   },
   "team:Ferrari": {
     "type": "team",
     "slug": "Ferrari",
     "title": "Scuderia Ferrari",
-    "summary": "Scuderia Ferrari HP, the racing arm of Italian automaker Ferrari, holds the distinction of being both the longest-running and most accomplished outfit in Formula One history, participating continuously since the championship's inception in 1950. The team's iconic emblem has earned them the colloquial nickname \"the Prancing Horse\" among motorsport enthusiasts and commentators.",
+    "summary": "Scuderia Ferrari, Italy's premier racing outfit and the racing arm of the Ferrari automobile company, has participated in every Formula One World Championship since the sport's inception in 1950, making it the longest-continuous competitor in the series. The team, identified by its iconic prancing horse emblem, stands as Formula One's most accomplished organization in terms of championship success and historical significance.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Scuderia_Ferrari"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "80864901594b391e"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "45be89d081684b5a"
   },
   "team:Haas F1 Team": {
     "type": "team",
     "slug": "Haas F1 Team",
     "title": "Haas F1 Team",
-    "summary": "Gene Haas founded this American-licensed Formula One team in 2014, with its first competitive season arriving in 2016. Currently led by team principal Ayao Komatsu following Guenther Steiner's departure in early 2024, the squad has established itself as a fixture on the F1 grid since its inaugural campaign.",
+    "summary": "Gene Haas founded this American-licensed Formula One team in 2014, with the squad entering the championship in 2016. Currently led by team principal Ayao Komatsu following Guenther Steiner's departure in early 2024, the team has established itself as a competitive midfield competitor on the grid.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Haas_F1_Team"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "bc1ea3e5ede237df"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "45becf465503e6a8"
   },
   "team:Kick Sauber": {
     "type": "team",
     "slug": "Kick Sauber",
     "title": "Sauber Motorsport",
-    "summary": "Sauber Motorsport was a Swiss racing outfit founded by Peter Sauber in 1970 that progressed from sports car manufacturing to independent Formula One construction, earning notable endurance racing accolades including the 1989 Le Mans victory. After competing in F1 from 1993 onwards through various iterations, the operation ceased racing activities in 2025 as the sport's fourth-longest-running constructor by race entries, before being absorbed by Audi AG in 2024 to serve as the foundation for their F1 program.",
+    "summary": "Sauber was a Swiss racing outfit founded in 1970 that progressed from sports car competition to Formula One, where it competed as an independent constructor from 1993 onwards. The team secured endurance racing accolades including victory at Le Mans 1989, though it underwent numerous transformations during its three-decade F1 tenure before ceasing operations in 2025. Its acquisition by Audi in 2024 made it the foundation for Audi's return to the sport.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Sauber_Motorsport"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "ca8e07fb20990334"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "c58b6c2fe2bd4259"
   },
   "team:McLaren": {
     "type": "team",
     "slug": "McLaren",
     "title": "McLaren",
-    "summary": "McLaren Racing Limited represents a British Formula One competitor headquartered in Woking, operating as a division of the McLaren Group, which is fully owned by Mumtalakat Holding Company.",
+    "summary": "McLaren Racing is a British Formula One outfit headquartered at their Woking facility, operating as a subsidiary within the broader McLaren Group structure. The team competes under corporate sponsorship arrangements and is ultimately owned by Mumtalakat Holding Company.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/McLaren"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "dd709c910ca1d69c"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "20cd229b573378ce"
   },
   "team:Mercedes": {
     "type": "team",
     "slug": "Mercedes",
     "title": "Mercedes-AMG Petronas F1 Team",
-    "summary": "Mercedes has maintained a continuous presence in Formula One since 1954 through various team and engine manufacturer roles, most recently as the Mercedes-AMG Petronas Formula One Team based in Brackley under a German racing licence. The team underwent a significant ownership restructuring in January 2022 when Ineos joined as an equal partner alongside Mercedes-Benz Group and team principal Toto Wolff. Mercedes-branded competitors have traditionally been known as the \"Silver Arrows.",
+    "summary": "Mercedes has competed in Formula One since 1954 as both a constructor and engine supplier, with its current Brackley-based team operating under a German racing licence. The squad, now known as Mercedes-AMG Petronas, became jointly owned by Mercedes-Benz Group, Toto Wolff, and Ineos in equal thirds from January 2022. The marque's racing heritage is traditionally associated with the \"Silver Arrows\" designation.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_in_Formula_One"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "c8206e00a2d941f8"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "861a849e03f0d212"
   },
   "team:Racing Bulls": {
     "type": "team",
     "slug": "Racing Bulls",
     "title": "Racing Bulls",
-    "summary": "Visa Cash App Racing Bulls is an Italian Formula One constructor that commenced competition in 2024 as Red Bull GmbH's second team. Based in Faenza with operations in Milton Keynes, it operates alongside Red Bull Racing as part of the Austrian conglomerate's dual-team strategy in the sport.",
+    "summary": "Visa Cash App Racing Bulls is an Italian Formula One constructor that began competing in 2024 as the second team owned by Red Bull GmbH, alongside Red Bull Racing. Based in Faenza with operations near its sister team in Milton Keynes, the squad operates as part of Red Bull's dual-team structure in the championship.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Racing_Bulls"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "5a79bb01de17acba"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "6a34734786d60c63"
   },
   "team:RB": {
     "type": "team",
     "slug": "RB",
     "title": "Racing Bulls",
-    "summary": "Racing Bulls is an Italian Formula One constructor that began competing in 2024 as part of Red Bull's two-team operation. Based in Faenza with a secondary facility near its sister team in Milton Keynes, the squad serves as Red Bull's second racing outfit alongside the flagship Red Bull Racing team.",
+    "summary": "Visa Cash App Racing Bulls is an Italian Formula One constructor that commenced competition in 2024, based in Faenza with operations in Milton Keynes. As one of two Red Bull GmbH-owned teams alongside Red Bull Racing, it represents the conglomerate's second factory racing operation in the sport.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Racing_Bulls"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "2b980e170f804c42"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "d03ed40b7a5403a3"
   },
   "team:Red Bull Racing": {
     "type": "team",
     "slug": "Red Bull Racing",
     "title": "Red Bull Racing",
-    "summary": "Oracle Red Bull Racing operates as an Austrian-licensed Formula One team headquartered in England, competing since 2005 under Red Bull GmbH ownership alongside the Racing Bulls team. Christian Horner led the squad from its inception through 2024, with Laurent Mekies assuming the role of team principal thereafter.",
+    "summary": "Oracle Red Bull Racing operates as an Austrian-licensed Formula One team headquartered in England, forming part of Red Bull GmbH's motorsport portfolio alongside Racing Bulls. Founded in 2005 and led by Christian Horner until 2025, the team transitioned to Laurent Mekies as its new leader.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "1d838ce7ff7d2f8a"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "2a346db0d651f571"
   },
   "team:Williams": {
     "type": "team",
     "slug": "Williams",
     "title": "Williams Racing",
-    "summary": "Williams Grand Prix Engineering, a British Formula One constructor established in 1977 by Frank Williams and Patrick Head, operates from Grove, Oxfordshire. The team evolved from Williams's previous unsuccessful racing venture and will compete in 2026 as Atlassian Williams F1 Team.",
+    "summary": "Williams Grand Prix Engineering, a British Formula One constructor founded in 1977 by Frank Williams and Patrick Head, emerged from the remnants of Williams's earlier failed racing venture. Operating from its Grove, Oxfordshire headquarters, the team has established itself as a significant force in the sport's engineering and competitive landscape.",
     "source": {
       "label": "Wikipedia",
       "url": "https://en.wikipedia.org/wiki/Williams_Racing"
     },
     "badge": "verified",
-    "generatedAt": "2026-11-22T15:53:04.055Z",
-    "contentHash": "be91fe0f13631687"
+    "generatedAt": "2026-11-22T23:06:41.127Z",
+    "contentHash": "143691553b010eb5"
   }
 }
